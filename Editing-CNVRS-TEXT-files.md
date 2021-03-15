@@ -1,4 +1,3 @@
-# Editing CNVRS-TEXT files
 The CNVRS-TEXT-converted XML files are structured as follows:
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
