@@ -1,4 +1,3 @@
-# Editing MTX files
 The MTX-converted XML files are structured as follows:
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
