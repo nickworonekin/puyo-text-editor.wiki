@@ -47,8 +47,10 @@ Shows the arrow and waits for user input before proceeding.
 Erases all currently displayed characters.
 
 `<color value="n">...</color>`
+<br>or<br>
+`<color value="n" />`
 
-Changes the color of the specified characters to the color specified by n. n can be any number 0-65535.
+Changes the color of the specified characters to the color specified by n. n can be any number 0-65535. If no end tag is provided, the color applies to all the following characters.
 
 `<speed value="n" />`
 
